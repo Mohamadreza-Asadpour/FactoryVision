@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+
+# C++ / CMake
+cpp/build/
+cpp/build-*/
+*.so
+*.pyd
+*.o
+deps/
+
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Environment & secrets
+.env
+.env.local
+*.pem
+*.key
+
+# Storage (runtime data is not versioned; keep folder structure)
+storage/images/*
+storage/models/*
+storage/demo/*
+!storage/images/.gitkeep
+!storage/models/.gitkeep
+!storage/demo/.gitkeep
+storage/*.db
+storage/*.sqlite*
+
+# AI artifacts (large binaries)
+ai/models/*.pt
+ai/models/*.onnx
+ai/exports/
+ai/datasets/*/
+!ai/datasets/.gitkeep
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,8 @@
+# Optional heavy AI stack. Only needed for:
+#   * UltralyticsYoloDetector backend (loading .pt weights)
+#   * ai/training/train_yolo.py  (training on custom defect datasets)
+#   * ai/training/export_onnx.py (exporting .pt -> .onnx)
+# The ONNX Runtime backend (ai/inference/onnx_detector.py) works WITHOUT this file.
+torch>=2.2
+torchvision>=0.17
+ultralytics>=8.2

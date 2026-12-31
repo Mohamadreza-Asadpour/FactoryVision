@@ -1,0 +1,21 @@
+[
+  {
+    "name": "classical-cv-demo",
+    "version": "1.0.0",
+    "format": "builtin",
+    "path": "",
+    "input_size": 640,
+    "class_names": [
+      "surface_scratch", "crack", "deformation", "dimension_incorrect",
+      "coating_defect", "missing_component", "incorrect_assembly",
+      "contamination", "manufacturing_irregularity"
+    ],
+    "confidence_threshold": 0.45,
+    "iou_threshold": 0.45,
+    "status": "active",
+    "is_demo": true,
+    "notes": "DEMONSTRATION ENGINE: rule-based classical CV through the C++ core (top/bottom-hat stroke analysis, blob analysis, hole counting, calibrated geometry). NOT a trained neural network - clearly labeled on every detection. Register a trained YOLO model (.pt/.onnx) and activate it to switch engines.",
+    "metrics": {},
+    "created_at": "2026-12-22T00:00:00+00:00"
+  }
+]
